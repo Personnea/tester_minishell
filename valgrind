@@ -1,0 +1,1 @@
+valgrind -s --track-fds=yes --trace-children=yes  --leak-check=full --show-leak-kinds=all --suppressions=temp.supp --trace-children-skip-by-arg="*ls,*cat,*grep" ./minishell
